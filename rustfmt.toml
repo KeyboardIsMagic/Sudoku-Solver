@@ -1,0 +1,30 @@
+# Rust formatting configuration for CSC370/510 Final Project
+
+# Use edition 2021 formatting rules
+edition = "2021"
+
+# Maximum line width
+max_width = 100
+
+# Use tab for indentation (4 spaces)
+hard_tabs = false
+tab_spaces = 4
+
+# Imports formatting
+imports_granularity = "Crate"
+group_imports = "StdExternalCrate"
+
+# Trailing commas
+trailing_comma = "Vertical"
+
+# Match block formatting
+match_block_trailing_comma = true
+
+# Function formatting
+fn_single_line = false
+
+# Use field init shorthand when possible
+use_field_init_shorthand = true
+
+# Chain formatting
+chain_width = 60

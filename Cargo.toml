@@ -1,0 +1,28 @@
+[package]
+name = "sudoku-solver"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bin]]
+name = "sudoku"
+path = "src/main.rs"
+
+[[bench]]
+name = "solver_benchmarks"
+harness = false
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+overflow-checks = false
+
+[profile.bench]
+inherits = "release"
