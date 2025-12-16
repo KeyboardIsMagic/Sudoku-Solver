@@ -1,6 +1,6 @@
 # Sudoku Solver - High-Performance Rust Implementation
 
-A blazing-fast Sudoku solver using a hybrid Constraint Propagation + Dancing Links (DLX) approach. This implementation won **1st place** in a university programming competition, beating all participants including professors.
+A blazing-fast Sudoku solver using a hybrid Constraint Propagation + Dancing Links (DLX) approach. This implementation won **1st place** in a university programming competition.
 
 ## Performance
 
